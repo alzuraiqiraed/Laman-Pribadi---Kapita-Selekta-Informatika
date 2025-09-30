@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kapita Selekta Informatika - Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        header h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #666;
+            font-size: 1.1em;
+        }
+
+        .profile-section {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .profile-section h2 {
+            color: #764ba2;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .info-item {
+            padding: 15px;
+            background: #f8f9ff;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+
+        .info-item strong {
+            color: #667eea;
+        }
+
+        .content-section {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .content-section h2 {
+            color: #764ba2;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        .material-card {
+            background: linear-gradient(135deg, #f8f9ff 0%, #e8ecff 100%);
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 15px;
+            border-left: 5px solid #667eea;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .material-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(102, 126, 234, 0.3);
+        }
+
+        .material-card h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.4em;
+        }
+
+        .material-card p {
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .material-card ul {
+            margin-left: 20px;
+            color: #555;
+        }
+
+        .material-card li {
+            margin-bottom: 8px;
+        }
+
+        .link-section {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .link-section h2 {
+            color: #764ba2;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+
+        .link-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .link-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 25px;
+            border-radius: 15px;
+            color: white;
+            text-decoration: none;
+            display: block;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .link-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(102, 126, 234, 0.5);
+        }
+
+        .link-card h3 {
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+
+        .link-card p {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+
+        footer {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 20px;
+            border-radius: 20px;
+            text-align: center;
+            color: #666;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            margin: 5px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8em;
+            }
+            
+            .info-grid, .link-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Kapita Selekta Informatika</h1>
+            <p>Repository of Applied Software Projects (RASP)</p>
+            <p>Mata Kuliah CIK 415</p>
+        </header>
+
+        <div class="profile-section">
+            <h2>👤 Profil Mahasiswa</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <strong>Nama:</strong> Raed Basheer Abbas Hasan Al-Zuraiqi
+                </div>
+                <div class="info-item">
+                    <strong>NPM:</strong> 2315061133
+                </div>
+                <div class="info-item">
+                    <strong>Program Studi:</strong>Teknik Informatika
+                </div>
+                <div class="info-item">
+                    <strong>Dosen:</strong> Dr. Raden Arum Setia Priadi
+                </div>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2>📖 Material Kuliah</h2>
+            
+            <div class="material-card">
+                <h3>1. SWEBOK (Software Engineering Body of Knowledge)</h3>
+                <p>SWEBOK merupakan panduan komprehensif yang mendefinisikan batas-batas pengetahuan rekayasa perangkat lunak yang diterima secara umum.</p>
+                <ul>
+                    <li>Software Requirements</li>
+                    <li>Software Design</li>
+                    <li>Software Construction</li>
+                    <li>Software Testing</li>
+                    <li>Software Maintenance</li>
+                    <li>Software Configuration Management</li>
+                    <li>Software Engineering Management</li>
+                    <li>Software Engineering Process</li>
+                    <li>Software Engineering Models and Methods</li>
+                    <li>Software Quality</li>
+                </ul>
+                <div style="margin-top: 15px;">
+                    <span class="badge">Knowledge Area</span>
+                    <span class="badge">IEEE Standards</span>
+                    <span class="badge">Software Engineering</span>
+                </div>
+            </div>
+
+            <div class="material-card">
+                <h3>2. SWOT Analysis</h3>
+                <p>Analisis SWOT adalah metode perencanaan strategis untuk mengevaluasi kekuatan (Strengths), kelemahan (Weaknesses), peluang (Opportunities), dan ancaman (Threats) dalam proyek atau organisasi.</p>
+                <ul>
+                    <li><strong>Strengths:</strong> Faktor internal positif yang memberikan keunggulan</li>
+                    <li><strong>Weaknesses:</strong> Faktor internal negatif yang perlu diperbaiki</li>
+                    <li><strong>Opportunities:</strong> Faktor eksternal positif yang dapat dimanfaatkan</li>
+                    <li><strong>Threats:</strong> Faktor eksternal negatif yang perlu diantisipasi</li>
+                </ul>
+                <div style="margin-top: 15px;">
+                    <span class="badge">Strategic Planning</span>
+                    <span class="badge">Business Analysis</span>
+                    <span class="badge">Project Management</span>
+                </div>
+            </div>
+
+            <div class="material-card">
+                <h3>3. Web Design Standards</h3>
+                <p>Standar desain web mencakup prinsip-prinsip dan praktik terbaik dalam membangun website yang efektif, user-friendly, dan accessible.</p>
+                <ul>
+                    <li>User Experience (UX) Design</li>
+                    <li>Responsive Web Design</li>
+                    <li>Web Accessibility (WCAG)</li>
+                    <li>Performance Optimization</li>
+                    <li>SEO Best Practices</li>
+                    <li>Cross-browser Compatibility</li>
+                    <li>Mobile-first Approach</li>
+                    <li>Information Architecture</li>
+                </ul>
+                <div style="margin-top: 15px;">
+                    <span class="badge">UI/UX</span>
+                    <span class="badge">Frontend Development</span>
+                    <span class="badge">Web Standards</span>
+                </div>
+            </div>
+
+            <div class="material-card">
+                <h3>4. Open Source Philosophy</h3>
+                <p>Filosofi open source menekankan pada kolaborasi, transparansi, dan berbagi pengetahuan dalam pengembangan perangkat lunak.</p>
+                <ul>
+                    <li>Kebebasan untuk menggunakan software</li>
+                    <li>Kebebasan untuk mempelajari source code</li>
+                    <li>Kebebasan untuk memodifikasi</li>
+                    <li>Kebebasan untuk mendistribusikan</li>
+                    <li>Lisensi Open Source (GPL, MIT, Apache, dll)</li>
+                    <li>Komunitas dan kolaborasi</li>
+                    <li>Transparansi dan peer review</li>
+                </ul>
+                <div style="margin-top: 15px;">
+                    <span class="badge">Open Source</span>
+                    <span class="badge">Software Licensing</span>
+                    <span class="badge">Community Development</span>
+                </div>
+            </div>
+
+            <div class="material-card">
+                <h3>5. Repository of Applied Software Projects (RASP)</h3>
+                <p>RASP adalah pendekatan pembelajaran berbasis proyek yang mengintegrasikan teori dengan praktik pengembangan perangkat lunak.</p>
+                <ul>
+                    <li>Project-based learning</li>
+                    <li>Penerapan metodologi software engineering</li>
+                    <li>Version control dengan Git/GitHub</li>
+                    <li>Dokumentasi teknis</li>
+                    <li>Testing dan quality assurance</li>
+                    <li>Deployment dan maintenance</li>
+                </ul>
+                <div style="margin-top: 15px;">
+                    <span class="badge">Project Management</span>
+                    <span class="badge">Applied Learning</span>
+                    <span class="badge">Portfolio Development</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="link-section">
+            <h2>🔗 Link Referensi & Tugas</h2>
+            <div class="link-grid">
+                <a href="https://www.scribd.com/document/903734807/RPS-CIK-415-Kapita-Selekta-Informatika" target="_blank" class="link-card">
+                    <h3>📄 RPS Kapita Selekta</h3>
+                    <p>Rencana Pembelajaran Semester mata kuliah CIK 415</p>
+                </a>
+                
+                <a href="https://spada.kemdiktisaintek.go.id/course/view.php?id=3604&k=1" target="_blank" class="link-card">
+                    <h3>🎓 SPADA Kemdikti</h3>
+                    <p>Platform pembelajaran daring Kementerian Pendidikan</p>
+                </a>
+                
+                <a href="https://drive.google.com/drive/folders/1LbyvNBqI6PqStR-L2jNnFFEexIqu7NSC?usp=sharing" target="_blank" class="link-card">
+                    <h3>📁 Tugas Folder 1</h3>
+                    <p>Kumpulan tugas dan material pembelajaran</p>
+                </a>
+                
+                <a href="https://drive.google.com/drive/folders/1GhBEb6j6H7Xl9b6Sf0UFAy9u1E1r2KJq?usp=sharing" target="_blank" class="link-card">
+                    <h3>📁 Tugas Folder 2</h3>
+                    <p>Dokumentasi proyek dan deliverables</p>
+                </a>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2>🎯 Tujuan Pembelajaran</h2>
+            <div class="material-card">
+                <h3>Capaian Pembelajaran Mata Kuliah</h3>
+                <ul>
+                    <li>Memahami konsep-konsep penting dalam software engineering melalui SWEBOK</li>
+                    <li>Mampu melakukan analisis strategis menggunakan SWOT Analysis</li>
+                    <li>Menguasai standar dan best practices dalam web design</li>
+                    <li>Memahami filosofi dan praktik open source development</li>
+                    <li>Mampu mengembangkan dan mendokumentasikan proyek software secara profesional</li>
+                    <li>Membangun portfolio digital sebagai showcase pembelajaran</li>
+                </ul>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2025 Kapita Selekta Informatika - Repository of Applied Software Projects</p>
+            <p style="margin-top: 10px; font-size: 0.9em;">Dibuat sebagai tugas akhir mata kuliah Kapita Selekta</p>
+        </footer>
+    </div>
+</body>
+</html>
